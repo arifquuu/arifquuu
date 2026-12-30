@@ -2,7 +2,7 @@
 
 Web & Flutter developer based in Pontianak, Indonesia. Building practical applications from client billing workflows to offline-first clinic queues and menu pricing systems.
 
-**Portfolio**: [arifqu.vercel.app](https://arifqu.vercel.app/) | **CV**: [arifqu.vercel.app/cv](https://arifqu.vercel.app/cv) | **LinkedIn**: [Muhammad Arifqu Wa Liin](https://id.linkedin.com/in/m-arifqu-wa-liin-507bab326) | **Email**: [arifqukeren@gmail.com](mailto:arifqukeren@gmail.com)
+**Portfolio**: [arifqu.vercel.app](https://arifqu.vercel.app/) | **LinkedIn**: [Muhammad Arifqu Wa Liin](https://id.linkedin.com/in/m-arifqu-wa-liin-507bab326) | **Email**: [arifqukeren@gmail.com](mailto:arifqukeren@gmail.com)
 
 ## Selected Work
 
